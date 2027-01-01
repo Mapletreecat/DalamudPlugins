@@ -1,0 +1,28 @@
+name: Update install list
+
+on:
+  schedule:
+    - cron: '23 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Read the latest releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/update_list.py
+
+      - name: Save changes
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update install list"
+          git push

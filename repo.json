@@ -1,0 +1,59 @@
+[
+  {
+    "Author": "Mapletreecat",
+    "Name": "Improved Friend List",
+    "InternalName": "ImprovedFriendList",
+    "AssemblyVersion": "1.0.0.0",
+    "Description": "Friend list improvements.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "Friends",
+      "Social"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Friend list improvements.",
+    "AcceptsFeedback": true,
+    "RepoUrl": "https://github.com/Mapletreecat/ImprovedFriendList",
+    "IconUrl": "https://raw.githubusercontent.com/Mapletreecat/ImprovedFriendList/main/ImprovedFriendList/images/icon.png",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": 1798793110,
+    "DownloadLinkInstall": "https://github.com/Mapletreecat/ImprovedFriendList/releases/download/1.0.0.0/ImprovedFriendList.zip",
+    "DownloadLinkUpdate": "https://github.com/Mapletreecat/ImprovedFriendList/releases/download/1.0.0.0/ImprovedFriendList.zip",
+    "DownloadLinkTesting": "https://github.com/Mapletreecat/ImprovedFriendList/releases/download/1.0.0.0/ImprovedFriendList.zip"
+  },
+  {
+    "Author": "Mapletreecat",
+    "Name": "Plugin Shelf",
+    "InternalName": "PluginShelf",
+    "AssemblyVersion": "1.0.1.0",
+    "Description": "Sort your plugins into folders.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "Plugins",
+      "Folders",
+      "Organise"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Sort your plugins into folders.",
+    "AcceptsFeedback": true,
+    "RepoUrl": "https://github.com/Mapletreecat/PluginShelf",
+    "IconUrl": "https://raw.githubusercontent.com/Mapletreecat/PluginShelf/main/PluginShelf/images/icon.png",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": 1798793105,
+    "DownloadLinkInstall": "https://github.com/Mapletreecat/PluginShelf/releases/download/1.0.1.0/PluginShelf.zip",
+    "DownloadLinkUpdate": "https://github.com/Mapletreecat/PluginShelf/releases/download/1.0.1.0/PluginShelf.zip",
+    "DownloadLinkTesting": "https://github.com/Mapletreecat/PluginShelf/releases/download/1.0.1.0/PluginShelf.zip"
+  }
+]
